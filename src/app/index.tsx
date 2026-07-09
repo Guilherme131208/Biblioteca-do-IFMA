@@ -8,9 +8,8 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-const GREEN = "#00843D";
-const DARK_GREEN = "#006B32";
-const LIGHT_GREEN = "#EAF7EF";
+const GREEN = "#1565C0";
+const DARK_GREEN = "#0D47A1";
 
 export default function App() {
   return (
@@ -54,7 +53,7 @@ export default function App() {
 
             <Image
               source={{
-                uri: "https://cdn-icons-png.flaticon.com/512/2232/2232688.png",
+                uri: "https://cdn-icons-png.flaticon.com/512/2436/2436874.png",
               }}
               style={styles.bannerImage}
             />
@@ -75,26 +74,27 @@ export default function App() {
             <Text style={styles.category}>Educação</Text>
             <Text style={styles.category}>Ciências</Text>
             <Text style={styles.category}>Gestão</Text>
+            <Text style={styles.category}>Programação</Text>
           </ScrollView>
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2721/2721264.png"
-            title="Lógica de Programação"
-            author="Edécio Fernando Iepsen"
+            image="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+            title="Clean Code"
+            author="Robert C. Martin"
+            rating="4.9"
+          />
+
+          <BookCard
+            image="https://cdn-icons-png.flaticon.com/512/10433/10433049.png"
+            title="JavaScript: O Guia Definitivo"
+            author="David Flanagan"
             rating="4.8"
           />
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"
-            title="Banco de Dados"
-            author="Elmasri / Navathe"
-            rating="4.6"
-          />
-
-          <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2920/2920349.png"
-            title="Engenharia de Software"
-            author="Ian Sommerville"
+            image="https://cdn-icons-png.flaticon.com/512/4207/4207247.png"
+            title="React Native na Prática"
+            author="Fernando Anselmo"
             rating="4.7"
           />
         </ScrollView>
@@ -188,7 +188,7 @@ const styles = StyleSheet.create({
 
   subtitle: {
     fontSize: 15,
-    color: "#666666",
+    color: "#666",
     marginTop: 3,
   },
 
@@ -223,7 +223,7 @@ const styles = StyleSheet.create({
 
   searchText: {
     fontSize: 16,
-    color: "#888888",
+    color: "#888",
   },
 
   banner: {
@@ -242,14 +242,14 @@ const styles = StyleSheet.create({
   },
 
   bannerTitle: {
-    color: "#FFFFFF",
+    color: "#FFF",
     fontSize: 25,
     fontWeight: "900",
     width: 190,
   },
 
   bannerSubtitle: {
-    color: "#FFFFFF",
+    color: "#FFF",
     fontSize: 16,
     marginTop: 12,
     width: 190,
@@ -257,7 +257,7 @@ const styles = StyleSheet.create({
   },
 
   bannerButton: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFF",
     paddingVertical: 10,
     paddingHorizontal: 18,
     borderRadius: 10,
@@ -287,7 +287,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 24,
     fontWeight: "900",
-    color: "#111111",
+    color: "#111",
   },
 
   seeAll: {
@@ -302,7 +302,7 @@ const styles = StyleSheet.create({
 
   category: {
     backgroundColor: "#EFEFEF",
-    color: "#555555",
+    color: "#555",
     paddingVertical: 10,
     paddingHorizontal: 18,
     borderRadius: 22,
@@ -313,13 +313,13 @@ const styles = StyleSheet.create({
 
   categoryActive: {
     backgroundColor: GREEN,
-    color: "#FFFFFF",
+    color: "#FFF",
   },
 
   bookCard: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFF",
     borderWidth: 1,
     borderColor: "#E1E1E1",
     borderRadius: 18,
@@ -343,12 +343,12 @@ const styles = StyleSheet.create({
   bookTitle: {
     fontSize: 18,
     fontWeight: "900",
-    color: "#111111",
+    color: "#111",
   },
 
   bookAuthor: {
     fontSize: 14,
-    color: "#666666",
+    color: "#666",
     marginTop: 5,
   },
 
@@ -378,13 +378,12 @@ const styles = StyleSheet.create({
 
   available: {
     fontSize: 15,
-    color: "#555555",
+    color: "#555",
   },
 
   arrow: {
     fontSize: 40,
     color: GREEN,
-    fontWeight: "300",
     marginLeft: 8,
   },
 
@@ -394,7 +393,7 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     height: 82,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFF",
     borderTopWidth: 1,
     borderTopColor: "#E2E2E2",
     flexDirection: "row",
@@ -411,7 +410,7 @@ const styles = StyleSheet.create({
 
   navIcon: {
     fontSize: 28,
-    color: "#666666",
+    color: "#666",
   },
 
   navIconActive: {
@@ -420,7 +419,7 @@ const styles = StyleSheet.create({
 
   navLabel: {
     fontSize: 12,
-    color: "#555555",
+    color: "#555",
     marginTop: 4,
   },
 
